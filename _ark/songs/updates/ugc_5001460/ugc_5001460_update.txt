@@ -18,19 +18,19 @@ Time: 33840, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 34200, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 41040, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 41880, added: TOM GEMS PAD 2, TOM GEMS PAD 3
-Time: 49200, removed: EXPERT Blue, HARD Blue, added: HARD Yellow, EXPERT Yellow
-Time: 49320, removed: EXPERT Blue, HARD Blue, added: HARD Yellow, EXPERT Yellow
-Time: 56880, removed: EXPERT Blue, HARD Blue, added: HARD Yellow, EXPERT Yellow
-Time: 57000, removed: EXPERT Blue, HARD Blue, added: HARD Yellow, EXPERT Yellow
-Time: 58440, removed: EXPERT Blue
-Time: 58560, added: TOM GEMS PAD 3, HARD Blue
-Time: 58680, added: EXPERT Blue, TOM GEMS PAD 3, HARD Blue
+Time: 49200, removed: EXPERT Blue, HARD Blue, added: EXPERT Yellow, HARD Yellow
+Time: 49320, removed: EXPERT Blue, HARD Blue, added: EXPERT Yellow, HARD Yellow
+Time: 56880, removed: EXPERT Blue, HARD Blue, added: EXPERT Yellow, HARD Yellow
+Time: 57000, removed: EXPERT Blue, HARD Blue, added: EXPERT Yellow, HARD Yellow
+Time: 58500, removed: EXPERT Blue
+Time: 58560, added: HARD Blue, TOM GEMS PAD 3
+Time: 58680, added: EXPERT Blue, HARD Blue, TOM GEMS PAD 3
 Time: 67440, added: TOM GEMS PAD 2
-Time: 67920, added: TOM GEMS PAD 3, EXPERT Yellow
-Time: 68040, added: TOM GEMS PAD 3, EXPERT Yellow
+Time: 67920, added: EXPERT Yellow, TOM GEMS PAD 3
+Time: 68040, added: EXPERT Yellow, TOM GEMS PAD 3
 Time: 68520, added: TOM GEMS PAD 2
-Time: 76080, removed: EXPERT Blue, HARD Blue, added: HARD Yellow, EXPERT Yellow
-Time: 76200, removed: EXPERT Blue, HARD Blue, added: HARD Yellow, EXPERT Yellow
+Time: 76080, removed: EXPERT Blue, HARD Blue, added: EXPERT Yellow, HARD Yellow
+Time: 76200, removed: EXPERT Blue, HARD Blue, added: EXPERT Yellow, HARD Yellow
 Time: 77760, added: TOM GEMS PAD 3
 Time: 77880, added: TOM GEMS PAD 3
 Time: 84480, added: EXPERT Blue, HARD Blue
@@ -49,10 +49,10 @@ Time: 121680, added: TOM GEMS PAD 3
 Time: 122280, added: TOM GEMS PAD 2
 Time: 126000, removed: EXPERT Green, added: EXPERT Blue
 Time: 126120, removed: EXPERT Green, added: EXPERT Blue
-Time: 129840, removed: EXPERT Blue, MEDIUM Blue, HARD Blue, added: MEDIUM Yellow, HARD Yellow, EXPERT Yellow
-Time: 129960, removed: EXPERT Blue, MEDIUM Blue, HARD Blue, added: MEDIUM Yellow, HARD Yellow, EXPERT Yellow
-Time: 137520, removed: EXPERT Blue, MEDIUM Blue, HARD Blue, added: MEDIUM Yellow, HARD Yellow, EXPERT Yellow
-Time: 137640, removed: EXPERT Blue, MEDIUM Blue, HARD Blue, added: MEDIUM Yellow, HARD Yellow, EXPERT Yellow
+Time: 129840, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: EXPERT Yellow, MEDIUM Yellow, HARD Yellow
+Time: 129960, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: EXPERT Yellow, MEDIUM Yellow, HARD Yellow
+Time: 137520, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: EXPERT Yellow, MEDIUM Yellow, HARD Yellow
+Time: 137640, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: EXPERT Yellow, MEDIUM Yellow, HARD Yellow
 Time: 139200, added: TOM GEMS PAD 3
 Time: 139320, added: TOM GEMS PAD 3
 Time: 145920, added: EXPERT Blue
@@ -94,111 +94,64 @@ Time: 222360, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 227520, added: Solo Marker
 Time: 227880, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 229050, added: EXPERT Yellow
-Time: 229080, removed: EXPERT Yellow
+Time: 229110, removed: EXPERT Yellow
 Time: 229170, added: HARD Red
+Time: 229200, added: HARD Red
 Time: 229290, removed: HARD Red
-Time: 229380, removed: EXPERT Blue
-Time: 229470, removed: EXPERT Kick, added: MEDIUM Blue, HARD Blue
+Time: 229320, removed: HARD Red
+Time: 229440, removed: EXPERT Blue
+Time: 229470, added: MEDIUM Blue, HARD Blue
+Time: 229500, added: MEDIUM Blue, EXPERT Blue, HARD Blue
+Time: 229517, removed: EXPERT Kick
 Time: 229547, removed: EXPERT Kick
-Time: 229547, removed: EXPERT Blue
-Time: 229547, removed: MEDIUM Blue
-Time: 229547, removed: HARD Blue
-Time: 229590, added: EXPERT Kick
-Time: 229620, removed: EXPERT Blue
-Time: 229620, removed: MEDIUM Blue
-Time: 229620, removed: EXPERT Yellow
-Time: 229620, removed: HARD Blue
-Time: 229680, added: EXPERT Blue
-Time: 229710, removed: HARD Yellow
-Time: 229710, removed: EXPERT Yellow
-Time: 229770, added: EXPERT Blue
-Time: 229770, added: HARD Yellow
-Time: 229770, added: EXPERT Yellow
-Time: 229800, removed: HARD Yellow
-Time: 229800, removed: EXPERT Red
-Time: 229800, removed: EXPERT Yellow
-Time: 229860, added: HARD Red
-Time: 229860, added: EASY Red
-Time: 229860, added: EXPERT Red
-Time: 229860, added: EXPERT Blue
-Time: 229860, added: MEDIUM Red
-Time: 229920, removed: HARD Red
-Time: 229920, removed: EASY Red
-Time: 229920, removed: EXPERT Red
-Time: 229920, removed: MEDIUM Red
-Time: 229950, added: HARD Red
-Time: 229950, added: EASY Red
-Time: 229950, added: EXPERT Red
-Time: 229950, added: MEDIUM Red
-Time: 230010, removed: EXPERT Red
+Time: 229590, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: EXPERT Kick
+Time: 229620, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: EXPERT Kick
+Time: 229680, removed: EXPERT Yellow, added: EXPERT Blue
+Time: 229710, removed: EXPERT Yellow, added: EXPERT Blue
+Time: 229830, removed: EXPERT Red, added: EXPERT Blue
+Time: 229860, removed: EXPERT Red, added: EXPERT Blue
+Time: 229980, added: EXPERT Red
+Time: 230040, removed: EXPERT Red
 Time: 230100, added: EXPERT Red
 Time: 230111, removed: EXPERT Red
+Time: 230130, added: EXPERT Red
+Time: 230141, removed: EXPERT Red
 Time: 230280, removed: EXPERT Yellow, added: EXPERT Red
-Time: 230366, removed: HARD Red
-Time: 230366, removed: EXPERT Red
-Time: 230370, added: HARD Yellow
-Time: 230370, added: EXPERT Red
-Time: 230370, added: EXPERT Yellow
-Time: 230452, removed: MEDIUM Yellow
-Time: 230452, removed: EXPERT Yellow
-Time: 230460, added: MEDIUM Yellow
-Time: 230460, added: HARD Yellow
+Time: 230310, removed: EXPERT Yellow, added: EXPERT Red
+Time: 230366, removed: EXPERT Red, HARD Red
+Time: 230370, added: EXPERT Yellow, HARD Yellow
+Time: 230396, removed: EXPERT Red, HARD Red
+Time: 230400, added: EXPERT Yellow, HARD Yellow
+Time: 230430, added: EXPERT Red
+Time: 230452, removed: MEDIUM Yellow, EXPERT Yellow
 Time: 230460, added: EXPERT Red
-Time: 230520, removed: HARD Yellow
-Time: 230520, removed: EXPERT Yellow
-Time: 230550, added: MEDIUM Yellow
-Time: 230550, added: HARD Yellow
-Time: 230550, added: EXPERT Red
-Time: 230550, added: EXPERT Yellow
-Time: 230610, removed: EXPERT Blue
-Time: 230610, removed: EXPERT Yellow
-Time: 230610, removed: HARD Blue
-Time: 230670, added: EXPERT Blue
-Time: 230670, added: HARD Blue
-Time: 230730, removed: EXPERT Yellow
-Time: 230760, added: MEDIUM Yellow
-Time: 230760, added: HARD Yellow
-Time: 230760, added: EXPERT Yellow
-Time: 230760, added: EASY Blue
-Time: 230760, added: EXPERT Blue
-Time: 230820, removed: EASY Blue
-Time: 230820, removed: EXPERT Blue
-Time: 230820, removed: MEDIUM Blue
-Time: 230820, removed: HARD Blue
-Time: 230880, added: EXPERT Blue
-Time: 230910, removed: EXPERT Blue
-Time: 230910, removed: HARD Yellow
-Time: 230910, removed: EXPERT Yellow
-Time: 230970, added: EXPERT Blue
-Time: 230970, added: HARD Blue
-Time: 230970, added: EXPERT Yellow
-Time: 231000, removed: EXPERT Blue
-Time: 231000, removed: HARD Yellow
-Time: 231000, removed: EXPERT Yellow
-Time: 231060, added: EXPERT Blue
-Time: 231060, added: EXPERT Yellow
-Time: 231060, added: HARD Blue
+Time: 230482, removed: MEDIUM Yellow, EXPERT Yellow
+Time: 230520, removed: EXPERT Yellow, added: EXPERT Red, MEDIUM Yellow
+Time: 230550, removed: EXPERT Yellow, added: EXPERT Red, MEDIUM Yellow
+Time: 230640, removed: EXPERT Blue, HARD Blue
+Time: 230700, added: EXPERT Blue, HARD Blue
+Time: 230730, removed: EXPERT Yellow, added: EXPERT Blue
+Time: 230760, removed: EXPERT Yellow, added: EXPERT Blue
+Time: 230790, added: MEDIUM Yellow, EXPERT Yellow, HARD Yellow, EASY Blue
+Time: 230820, removed: MEDIUM Blue, EXPERT Blue, HARD Blue, added: HARD Yellow, MEDIUM Yellow, EXPERT Yellow
+Time: 230850, removed: EXPERT Blue, MEDIUM Blue, HARD Blue, EASY Blue
+Time: 230970, removed: EXPERT Yellow, HARD Yellow, added: EXPERT Blue, HARD Blue
+Time: 231000, removed: EXPERT Yellow, HARD Yellow, added: EXPERT Blue, HARD Blue
+Time: 231030, added: EXPERT Yellow
+Time: 231060, removed: EXPERT Blue, added: EXPERT Yellow
 Time: 231090, removed: EXPERT Blue
-Time: 231090, removed: HARD Yellow
-Time: 231090, removed: EXPERT Yellow
-Time: 231150, added: EXPERT Kick
-Time: 231150, added: TOM GEMS PAD 2
-Time: 231150, added: EXPERT Blue
-Time: 231150, added: TOM GEMS PAD 3
-Time: 231150, added: HARD Blue
-Time: 231180, removed: EXPERT Kick
-Time: 231180, removed: HARD Yellow
-Time: 231180, removed: EXPERT Yellow
-Time: 231240, added: EXPERT Kick
-Time: 231240, added: EXPERT Red
-Time: 231270, removed: EXPERT Kick
-Time: 231270, removed: EXPERT Red
+Time: 231120, added: EXPERT Blue, HARD Blue
+Time: 231150, removed: EXPERT Yellow, HARD Yellow, added: EXPERT Blue, HARD Blue
+Time: 231180, removed: EXPERT Yellow, HARD Yellow, added: TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 231210, added: EXPERT Kick
+Time: 231270, removed: EXPERT Kick, added: EXPERT Red
+Time: 231330, removed: EXPERT Red
 Time: 231480, added: Solo Marker
+Differences found in track 'PART BASS':
+Time: 164160, removed: MEDIUM Blue, EASY Yellow, added: EASY Orange, MEDIUM Orange
+Time: 164280, removed: MEDIUM Blue, EASY Yellow, added: EASY Orange, MEDIUM Orange
 Differences found in track 'PART GUITAR':
 Time: 40080, removed: EASY Yellow, added: EASY Orange
 Time: 40200, removed: EASY Yellow, added: EASY Orange
 Time: 40560, removed: MEDIUM Blue, added: MEDIUM Orange
 Time: 40680, removed: MEDIUM Blue, added: MEDIUM Orange
-Text differences found in track 'PART VOCALS':
-Time: 222239, Text event changed from '[no event]' to '[idle_realtime]'
-Time: 222240, Text event changed from '[idle_realtime]' to '[no event]'

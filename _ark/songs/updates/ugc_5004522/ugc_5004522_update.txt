@@ -1,4 +1,3 @@
-New track in update: 'havefaithinme_rbn'
 Differences found in track 'PART DRUMS':
 Time: 105600, removed: MEDIUM Green, HARD Green, EASY Green, EXPERT Green, added: HARD Blue, EASY Blue, EXPERT Blue, MEDIUM Blue
 Time: 105720, removed: MEDIUM Green, HARD Green, EASY Green, EXPERT Green, added: HARD Blue, EASY Blue, EXPERT Blue, MEDIUM Blue

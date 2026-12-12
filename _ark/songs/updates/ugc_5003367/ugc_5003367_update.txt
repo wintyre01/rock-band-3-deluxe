@@ -177,8 +177,8 @@ Time: 194400, added: TOM GEMS PAD 3
 Time: 194520, added: TOM GEMS PAD 3
 Time: 194640, added: TOM GEMS PAD 3
 Time: 194760, added: TOM GEMS PAD 3
-Time: 194880, removed: EASY Blue, MEDIUM Blue, EXPERT Yellow, HARD Yellow, added: HARD Green, EXPERT Green, TOM GEMS PAD 3, MEDIUM Green, EASY Green
-Time: 195000, removed: EASY Blue, MEDIUM Blue, EXPERT Yellow, HARD Yellow, added: HARD Green, TOM GEMS PAD 3, EXPERT Green, MEDIUM Green, EASY Green
+Time: 194880, removed: EXPERT Yellow, MEDIUM Blue, HARD Yellow, EASY Blue, added: EASY Green, EXPERT Green, MEDIUM Green, TOM GEMS PAD 3, HARD Green
+Time: 195000, removed: EXPERT Yellow, MEDIUM Blue, HARD Yellow, EASY Blue, added: EASY Green, EXPERT Green, MEDIUM Green, TOM GEMS PAD 3, HARD Green
 Time: 195120, added: TOM GEMS PAD 3
 Time: 195240, added: TOM GEMS PAD 3
 Time: 195360, added: TOM GEMS PAD 3
@@ -186,8 +186,8 @@ Time: 195480, added: TOM GEMS PAD 3
 Time: 195600, added: TOM GEMS PAD 3
 Time: 195720, added: TOM GEMS PAD 3
 Time: 195840, added: TOM GEMS PAD 3
-Time: 204240, removed: HARD Yellow, EXPERT Yellow
-Time: 204360, removed: HARD Yellow, EXPERT Yellow
+Time: 204240, removed: EXPERT Yellow, HARD Yellow
+Time: 204360, removed: EXPERT Yellow, HARD Yellow
 Time: 209520, added: TOM GEMS PAD 2
 Time: 209640, added: TOM GEMS PAD 2
 Time: 209760, added: TOM GEMS PAD 2
@@ -219,16 +219,16 @@ Time: 241560, added: TOM GEMS PAD 3
 Time: 241680, added: TOM GEMS PAD 3
 Time: 241800, added: TOM GEMS PAD 3
 Time: 241920, added: TOM GEMS PAD 3
-Time: 244800, removed: HARD Green, EXPERT Green, EASY Green, MEDIUM Green, added: HARD Yellow, EASY Yellow, EXPERT Yellow, MEDIUM Yellow
-Time: 244920, removed: HARD Green, EXPERT Green, EASY Green, MEDIUM Green, added: HARD Yellow, EASY Yellow, EXPERT Yellow, MEDIUM Yellow
-Time: 245760, removed: EASY Blue, EXPERT Blue, MEDIUM Blue, added: TOM GEMS PAD 4, EASY Green, MEDIUM Green, EXPERT Yellow
-Time: 245880, removed: EASY Blue, EXPERT Blue, MEDIUM Blue, added: TOM GEMS PAD 4, EASY Green, MEDIUM Green, EXPERT Yellow
+Time: 244800, removed: EASY Green, HARD Green, EXPERT Green, MEDIUM Green, added: EASY Yellow, EXPERT Yellow, MEDIUM Yellow, HARD Yellow
+Time: 244920, removed: EASY Green, HARD Green, EXPERT Green, MEDIUM Green, added: EASY Yellow, EXPERT Yellow, MEDIUM Yellow, HARD Yellow
+Time: 245760, removed: MEDIUM Blue, EXPERT Blue, EASY Blue, added: EASY Green, EXPERT Yellow, MEDIUM Green, TOM GEMS PAD 4
+Time: 245880, removed: MEDIUM Blue, EXPERT Blue, EASY Blue, added: EASY Green, EXPERT Yellow, MEDIUM Green, TOM GEMS PAD 4
 Time: 246000, added: TOM GEMS PAD 4
 Time: 246120, added: TOM GEMS PAD 4
 Time: 246240, added: TOM GEMS PAD 4
 Time: 246360, added: TOM GEMS PAD 4
-Time: 246480, removed: HARD Yellow, EASY Yellow, EXPERT Yellow, MEDIUM Yellow, added: EASY Blue, MEDIUM Blue, HARD Blue, TOM GEMS PAD 4, EXPERT Blue, TOM GEMS PAD 3
-Time: 246600, removed: HARD Yellow, EASY Yellow, EXPERT Yellow, MEDIUM Yellow, added: EASY Blue, MEDIUM Blue, HARD Blue, TOM GEMS PAD 4, EXPERT Blue, TOM GEMS PAD 3
+Time: 246480, removed: EASY Yellow, EXPERT Yellow, MEDIUM Yellow, HARD Yellow, added: EXPERT Blue, MEDIUM Blue, TOM GEMS PAD 3, TOM GEMS PAD 4, HARD Blue, EASY Blue
+Time: 246600, removed: EASY Yellow, EXPERT Yellow, MEDIUM Yellow, HARD Yellow, added: EXPERT Blue, MEDIUM Blue, TOM GEMS PAD 3, TOM GEMS PAD 4, HARD Blue, EASY Blue
 Time: 246720, added: TOM GEMS PAD 4
 Time: 246840, added: TOM GEMS PAD 4
 Time: 246960, added: TOM GEMS PAD 4
@@ -277,8 +277,8 @@ Time: 252000, added: TOM GEMS PAD 4
 Time: 252120, added: TOM GEMS PAD 4
 Time: 252240, added: TOM GEMS PAD 4
 Time: 252360, added: TOM GEMS PAD 4
-Time: 252480, removed: EASY Blue, EXPERT Blue, MEDIUM Blue, added: TOM GEMS PAD 4, EXPERT Green, MEDIUM Green, EXPERT Yellow, EASY Green
-Time: 252600, removed: EASY Blue, EXPERT Blue, MEDIUM Blue, added: TOM GEMS PAD 4, EXPERT Green, MEDIUM Green, EXPERT Yellow, EASY Green
+Time: 252480, removed: MEDIUM Blue, EXPERT Blue, EASY Blue, added: EASY Green, EXPERT Yellow, EXPERT Green, MEDIUM Green, TOM GEMS PAD 4
+Time: 252600, removed: MEDIUM Blue, EXPERT Blue, EASY Blue, added: EASY Green, EXPERT Yellow, EXPERT Green, MEDIUM Green, TOM GEMS PAD 4
 Time: 252720, added: TOM GEMS PAD 4
 Time: 252840, added: TOM GEMS PAD 4
 Time: 252960, added: TOM GEMS PAD 4
@@ -373,14 +373,9 @@ Time: 317760, added: TOM GEMS PAD 3
 Time: 317840, added: TOM GEMS PAD 3
 Time: 317920, added: TOM GEMS PAD 3
 Time: 318000, removed: EXPERT Kick, HARD Kick, added: TOM GEMS PAD 3
-Time: 318080, added: EXPERT Kick
-Time: 318080, added: EXPERT Blue
-Time: 318080, added: TOM GEMS PAD 3
-Time: 318080, added: HARD Kick
-Time: 318120, removed: EXPERT Kick
-Time: 318120, removed: HARD Kick
-Time: 318160, added: EXPERT Kick
-Time: 318160, added: HARD Kick
+Time: 318080, added: EXPERT Kick, EXPERT Blue, HARD Kick, TOM GEMS PAD 3
+Time: 318120, removed: EXPERT Kick, HARD Kick
+Time: 318160, added: EXPERT Kick, HARD Kick
 Time: 347520, added: TOM GEMS PAD 2
 Time: 347640, added: TOM GEMS PAD 2
 Time: 347760, added: TOM GEMS PAD 2
@@ -422,8 +417,3 @@ Time: 377040, added: TOM GEMS PAD 2
 Time: 377280, added: TOM GEMS PAD 3
 Time: 377400, added: TOM GEMS PAD 3
 Time: 377520, added: TOM GEMS PAD 3
-Text differences found in track 'PART DRUMS':
-Time: 380280, Text event changed from '[idle]' to '[no event]'
-Text differences found in track 'PART VOCALS':
-Time: 380159, Text event changed from '[no event]' to '[idle_realtime]'
-Time: 380160, Text event changed from '[idle_realtime]' to '[no event]'

@@ -2,7 +2,7 @@ New track in update: 'HARM1'
 New track in update: 'HARM2'
 New track in update: 'HARM3'
 Differences found in track 'PART DRUMS':
-Time: 3840, added: TOM GEMS PAD 3, TOM GEMS PAD 2
+Time: 3840, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 45000, added: TOM GEMS PAD 2
 Time: 45720, added: TOM GEMS PAD 3
 Time: 76800, added: TOM GEMS PAD 3
@@ -11,26 +11,27 @@ Time: 89040, removed: HARD Blue
 Time: 89160, removed: HARD Blue
 Time: 90480, removed: HARD Blue
 Time: 90600, removed: HARD Blue
-Time: 92280, added: TOM GEMS PAD 3, TOM GEMS PAD 2
-Time: 96000, added: TOM GEMS PAD 3, TOM GEMS PAD 2
-Time: 103320, added: TOM GEMS PAD 3, TOM GEMS PAD 2
-Time: 111360, added: TOM GEMS PAD 3, TOM GEMS PAD 2
-Time: 122520, added: TOM GEMS PAD 3, TOM GEMS PAD 2
+Time: 92280, added: TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 96000, added: TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 103320, added: TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 111360, added: TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 113280, removed: DRUM FILL (use all 5), DRUM FILL, DRUM FILL, DRUM FILL, DRUM FILL
+Time: 115200, removed: DRUM FILL (use all 5), DRUM FILL, DRUM FILL, DRUM FILL, DRUM FILL
+Time: 122520, added: TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 123120, removed: HARD Green, EXPERT Green, added: EXPERT Blue, HARD Blue
 Time: 123240, removed: HARD Green, EXPERT Green, added: EXPERT Blue, HARD Blue
-Time: 123360, removed: HARD Green, MEDIUM Green, EXPERT Green, added: EXPERT Blue, MEDIUM Blue, HARD Blue
-Time: 123480, removed: HARD Green, MEDIUM Green, EXPERT Green, added: EXPERT Blue, MEDIUM Blue, HARD Blue
+Time: 123360, removed: HARD Green, EXPERT Green, MEDIUM Green, added: EXPERT Blue, MEDIUM Blue, HARD Blue
+Time: 123480, removed: HARD Green, EXPERT Green, MEDIUM Green, added: MEDIUM Blue, EXPERT Blue, HARD Blue
 Time: 124080, removed: HARD Green, EXPERT Green, added: EXPERT Blue, HARD Blue
 Time: 124200, removed: HARD Green, EXPERT Green, added: EXPERT Blue, HARD Blue
-Time: 124320, removed: HARD Green, MEDIUM Green, EXPERT Green, added: EXPERT Blue, MEDIUM Blue, HARD Blue
-Time: 124440, removed: HARD Green, MEDIUM Green, EXPERT Green, added: EXPERT Blue, MEDIUM Blue, HARD Blue
+Time: 124320, removed: HARD Green, EXPERT Green, MEDIUM Green, added: EXPERT Blue, MEDIUM Blue, HARD Blue
+Time: 124440, removed: HARD Green, EXPERT Green, MEDIUM Green, added: MEDIUM Blue, EXPERT Blue, HARD Blue
 Time: 136320, added: TOM GEMS PAD 3
+Time: 142080, removed: DRUM FILL (use all 5), DRUM FILL, DRUM FILL, DRUM FILL, DRUM FILL
+Time: 145920, added: DRUM FILL (use all 5), DRUM FILL, DRUM FILL, DRUM FILL, DRUM FILL
 Time: 151320, added: TOM GEMS PAD 3
-Time: 151680, removed: EASY Red, MEDIUM Blue, HARD Blue, EASY Blue, added: HARD Green, MEDIUM Green, EASY Green
-Time: 151800, removed: EASY Red, MEDIUM Blue, HARD Blue, EASY Blue, added: HARD Green, MEDIUM Green, EASY Green
-Text differences found in track 'PART DRUMS':
-Time: 152159, Text event changed from '[no event]' to '[idle_realtime]'
-Time: 152160, Text event changed from '[idle_realtime]' to '[no event]'
+Time: 151680, removed: EASY Blue, MEDIUM Blue, EASY Red, HARD Blue, added: EASY Green, HARD Green, MEDIUM Green
+Time: 151800, removed: EASY Blue, MEDIUM Blue, EASY Red, HARD Blue, added: EASY Green, HARD Green, MEDIUM Green
 Differences found in track 'PART GUITAR':
 Time: 88320, removed: EASY Yellow, added: EASY Blue
 Time: 88440, removed: EASY Yellow, added: EASY Blue

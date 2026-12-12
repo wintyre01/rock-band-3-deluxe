@@ -82,10 +82,10 @@ Time: 121680, removed: EXPERT Blue, added: TOM GEMS PAD 2
 Time: 121800, removed: EXPERT Blue, added: TOM GEMS PAD 2
 Time: 121920, removed: EXPERT Yellow, added: TOM GEMS PAD 3
 Time: 122040, removed: EXPERT Yellow, added: TOM GEMS PAD 3
-Time: 125760, added: TOM GEMS PAD 2, EXPERT Blue, TOM GEMS PAD 3
-Time: 125880, added: TOM GEMS PAD 2, EXPERT Blue, TOM GEMS PAD 3
-Time: 127680, added: TOM GEMS PAD 2, EXPERT Blue, TOM GEMS PAD 3
-Time: 127800, added: TOM GEMS PAD 2, EXPERT Blue, TOM GEMS PAD 3
+Time: 125760, added: EXPERT Blue, TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 125880, added: EXPERT Blue, TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 127680, added: EXPERT Blue, TOM GEMS PAD 2, TOM GEMS PAD 3
+Time: 127800, added: EXPERT Blue, TOM GEMS PAD 2, TOM GEMS PAD 3
 Time: 144000, added: TOM GEMS PAD 2
 Time: 144120, added: TOM GEMS PAD 2
 Time: 144240, added: TOM GEMS PAD 2
@@ -318,17 +318,18 @@ Time: 539640, added: TOM GEMS PAD 2
 Time: 539760, added: TOM GEMS PAD 2
 Time: 539880, added: TOM GEMS PAD 2
 Time: 541080, added: TOM GEMS PAD 2
-Time: 541080, added: EXPERT Yellow
-Time: 541140, removed: HARD Yellow
-Time: 541140, removed: EASY Yellow
-Time: 541140, removed: EXPERT Yellow
-Time: 541140, removed: MEDIUM Yellow
 Time: 541200, added: TOM GEMS PAD 2
-Time: 541200, added: HARD Yellow
-Time: 541200, added: EASY Yellow
-Time: 541200, added: EXPERT Yellow
-Time: 541200, added: MEDIUM Yellow
 Time: 541320, added: TOM GEMS PAD 2
+Differences found in track 'PART BASS':
+Time: 205440, removed: MEDIUM Blue, EASY Yellow, added: EASY Orange, MEDIUM Orange
+Time: 206640, removed: EASY Yellow, added: EASY Orange
+Time: 206880, removed: MEDIUM Blue, added: MEDIUM Orange
+Time: 407040, added: OVERDRIVE
+Time: 410880, added: OVERDRIVE
+Time: 451200, added: OVERDRIVE
+Time: 455040, added: OVERDRIVE
+Time: 514560, added: OVERDRIVE
+Time: 520320, added: OVERDRIVE
 Differences found in track 'PART GUITAR':
 Time: 11760, removed: Force HOPO On
 Time: 11880, removed: Force HOPO On
@@ -440,5 +441,3 @@ Time: 466800, removed: Force HOPO On
 Time: 466920, removed: Force HOPO On
 Time: 470160, removed: Force HOPO On
 Time: 470280, removed: Force HOPO On
-Text differences found in track 'PART VOCALS':
-Time: 401280, Text event changed from '[play] ' to '[play]'

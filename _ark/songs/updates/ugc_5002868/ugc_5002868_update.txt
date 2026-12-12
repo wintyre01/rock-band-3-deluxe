@@ -13,6 +13,12 @@ New track in update: 'PART REAL_KEYS_E'
 New track in update: 'PART REAL_KEYS_H'
 New track in update: 'PART REAL_KEYS_M'
 New track in update: 'PART REAL_KEYS_X'
+Differences found in track 'PART BASS':
+Time: 192480, removed: EASY Green, MEDIUM Green, HARD Green, EXPERT Green
+Time: 197040, added: EASY Green, MEDIUM Green, HARD Green, EXPERT Green
+Text differences found in track 'PART BASS':
+Time: 192480, Text event changed from '[idle_realtime]' to '[no event]'
+Time: 197279, Text event changed from '[no event]' to '[idle_realtime]'
 Differences found in track 'PART DRUMS':
 Time: 10440, added: EASY Kick, MEDIUM Kick
 Time: 10560, removed: MEDIUM Red, EASY Red, added: EASY Kick, TOM GEMS PAD 2, MEDIUM Kick

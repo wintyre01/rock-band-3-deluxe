@@ -1,4 +1,5 @@
-New track in update: 'airbrushed_rbn'
+New track in update: 'PART REAL_BASS'
+New track in update: 'PART REAL_GUITAR'
 Differences found in track 'PART DRUMS':
 Time: 22560, removed: EXPERT Red, added: EXPERT Green
 Time: 22680, removed: EXPERT Red, added: EXPERT Green
@@ -34,6 +35,3 @@ Time: 276240, removed: TOM GEMS PAD 2, EXPERT Yellow, added: EXPERT Red
 Time: 276360, removed: TOM GEMS PAD 2, EXPERT Yellow, added: EXPERT Red
 Time: 327840, added: EASY Red
 Time: 328080, removed: EASY Red
-Text differences found in track 'PART KEYS':
-Time: 355199, Text event changed from '[no event]' to '[idle_realtime]'
-Time: 355200, Text event changed from '[idle_realtime]' to '[no event]'
